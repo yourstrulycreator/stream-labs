@@ -1,0 +1,36 @@
+# Data files
+data/
+*.mp4
+*.webm
+*.mkv
+*.wav
+*.mp3
+
+# Results
+results/*.png
+results/*.csv
+results/*.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
